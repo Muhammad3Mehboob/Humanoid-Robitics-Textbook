@@ -20,15 +20,15 @@ const config = {
   },
 
   // Set the production url of your site here
-  url: 'https://your-username.github.io',
+  url: 'https://muhammad3mehboob.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/ai-native-physical-ai-textbook/',
+  baseUrl: '/Humanoid-Robitics-Textbook/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'your-username', // Usually your GitHub org/user name.
-  projectName: 'ai-native-physical-ai-textbook', // Usually your repo name.
+  organizationName: 'Muhammad3Mehboob', // Usually your GitHub org/user name.
+  projectName: 'Humanoid-Robitics-Textbook', // Usually your repo name.
 
   onBrokenLinks: 'throw',
 
@@ -50,7 +50,7 @@ const config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/your-username/ai-native-physical-ai-textbook',
+            'https://github.com/Muhammad3Mehboob/Humanoid-Robitics-Textbook',
           routeBasePath: '/', // Serve the docs at the site's root
         },
         blog: {
@@ -98,7 +98,7 @@ const config = {
           },
           {to: '/blog', label: 'Blog', position: 'left'},
           {
-            href: 'https://github.com/your-username/ai-native-physical-ai-textbook',
+            href: 'https://github.com/Muhammad3Mehboob/Humanoid-Robitics-Textbook',
             label: 'GitHub',
             position: 'right',
           },
