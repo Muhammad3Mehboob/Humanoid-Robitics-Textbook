@@ -1,55 +1,56 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+SYNC IMPACT REPORT
+Version change: 0.1.0 → 1.0.0 (Initial constitution for AI-Native Textbook project)
+List of modified principles:
+- PROJECT_NAME: AI-Native Textbook for Teaching Physical AI & Humanoid Robotics
+- PRINCIPLE_1_NAME: Accuracy-First → All robotics, ROS 2, Gazebo, NVIDIA Isaac, and VLA content must be technically correct and consistent with official documentation
+- PRINCIPLE_2_NAME: Clarity for Undergraduates → Content must be written for undergraduate-level learners of AI, Robotics, and Computer Science
+- PRINCIPLE_3_NAME: Structured Curriculum → Content must follow the 4-module + 13-week structure defined in the course outline
+- PRINCIPLE_4_NAME: Pedagogical Excellence → Every chapter must include learning objectives, theory, code examples, labs, assignments, quizzes, and diagrams
+- PRINCIPLE_5_NAME: AI-Native Development → All chapters must be generated, refined, and maintained using the Spec-Kit Plus workflow
+- PRINCIPLE_6_NAME: Multi-Agent Collaboration → Claude Code and Spec-Kit Plus must be used as the primary development process
+Added sections: Technical Standards, Quality Requirements
+Removed sections: None (replaced template placeholders with specific content)
+Templates requiring updates:
+- ✅ .specify/templates/plan-template.md - Constitution Check section should consider new principles
+- ✅ .specify/templates/spec-template.md - Requirements should align with new principles
+- ✅ .specify/templates/tasks-template.md - Tasks should reflect new principles
+- ⚠️ No command files found to update
+- ⚠️ No runtime docs found to update
+Follow-up TODOs: None
+-->
+# AI-Native Textbook for Teaching Physical AI & Humanoid Robotics Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Accuracy-First
+All robotics, ROS 2, Gazebo, NVIDIA Isaac, and VLA content must be technically correct and consistent with official documentation. This principle ensures that all textbook content maintains the highest technical standards and aligns with established frameworks and best practices.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Clarity for Undergraduates
+Content must be written for undergraduate-level learners of AI, Robotics, and Computer Science. All explanations, examples, and concepts must be accessible to students with foundational programming and mathematics knowledge.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Structured Curriculum
+Content must follow the 4-module + 13-week structure defined in the course outline. This ensures comprehensive coverage of Physical AI, ROS 2 fundamentals, Gazebo simulation, NVIDIA Isaac platform, and Vision-Language-Action systems across the academic term.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Pedagogical Excellence
+Every chapter must include learning objectives, theory, code examples, labs, assignments, quizzes, and diagrams. This comprehensive structure ensures effective learning and assessment at every stage of the curriculum.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### AI-Native Development
+All chapters must be generated, refined, and maintained using the Spec-Kit Plus workflow (constitution → specify → clarify → plan → tasks → implement). This ensures consistent, automated, and scalable textbook development.
 
-### [PRINCIPLE_6_NAME]
+### Multi-Agent Collaboration
+Claude Code and Spec-Kit Plus must be used as the primary development process. This leverages AI-native tools for efficient and high-quality content creation and maintenance.
 
+## Technical Standards
 
-[PRINCIPLE__DESCRIPTION]
+Framework: Docusaurus v3+ with context-7 MCP server integration for latest template. Format: All chapters in Markdown/MDX with proper Docusaurus structure (docs/, sidebar.js/, static/). Deployment: GitHub Pages with MCP-driven automation. Coding Standards: ROS 2 (Humble/Iron), Python rclpy, Gazebo Garden+, Unity HDRP, Isaac Sim 4.x. All technical content must be validated through Claude Code or container validation.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Quality Requirements
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+No plagiarism; all writing must be original. Technical depth must match professional robotics material. Clarity must match university-level textbooks. Each chapter must include learning objectives, theory, code examples, practical labs, assignments, quizzes, glossary, and references. Content must follow the official 13-week course structure precisely with no hallucinated APIs, ROS topics, Isaac methods, or robotics principles. All chapters must compile successfully in Docusaurus.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+All development must comply with this constitution. All textbook content must follow the Spec-Kit Plus workflow (constitution → specify → clarify → plan → tasks → implement). Changes to core principles require explicit documentation of rationale and impact assessment. Quality gates include Docusaurus compilation validation, technical accuracy verification, and pedagogical effectiveness review. All code examples must be tested through Claude Code or container validation before integration.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-12 | **Last Amended**: 2025-12-12
