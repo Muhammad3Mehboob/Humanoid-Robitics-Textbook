@@ -4,61 +4,56 @@
 const sidebars = {
   tutorialSidebar: [
     'intro',
+
     {
       type: 'category',
-      label: 'Module 1: Physical AI Foundations',
+      label: 'Foundations',
       items: [
-        'physical-ai-foundations/introduction-to-physical-ai',
-        'physical-ai-foundations/sensors-and-perception',
-        'physical-ai-foundations/robot-movement-and-locomotion'
+        'project-completion-summary',
       ],
     },
+
     {
       type: 'category',
-      label: 'Module 2: ROS2: Robot Nervous System',
+      label: 'Module 1 – ROS 2 (Robot Nervous System)',
       items: [
-        'ros2-robot-nervous-system/introduction-to-ros2',
-        'ros2-robot-nervous-system/nodes-topics-services',
-        'ros2-robot-nervous-system/ros2-packages-and-workspaces'
+        'modules/module-1-ros2/week-3-overview',
+        'modules/module-1-ros2/ros-basics',
+        'modules/module-1-ros2/ros-actions-sensors',
       ],
     },
+
     {
       type: 'category',
-      label: 'Module 3: Digital Twin Simulation',
+      label: 'Module 2 – Gazebo + Unity (Digital Twin)',
       items: [
-        'digital-twin-simulation/introduction-to-digital-twins',
-        'digital-twin-simulation/gazebo-simulation',
-        'digital-twin-simulation/unity-robotics-simulation'
+        'modules/module-2-gazebo-unity/gazebo-simulation',
+        'modules/module-2-gazebo-unity/unity-robotics-pipeline',
       ],
     },
+
     {
       type: 'category',
-      label: 'Module 4: NVIDIA Isaac Robotics',
+      label: 'Module 3 – NVIDIA Isaac (AI-Robot Brain)',
       items: [
-        'nvidia-isaac-robotics/introduction-to-nvidia-isaac',
-        'nvidia-isaac-robotics/isaac-sim',
-        'nvidia-isaac-robotics/isaac-ros'
+        'modules/module-3-nvidia-isaac/nvidia-isaac-basics',
+        'modules/module-3-nvidia-isaac/isaac-perception-sim2real',
+        'modules/module-3-nvidia-isaac/isaac-advanced-topics',
       ],
     },
+
     {
       type: 'category',
-      label: 'Module 5: VLA Robots',
+      label: 'Module 4 – Vision-Language-Action + Humanoid Robotics',
       items: [
-        'vla-robots/introduction-to-vla-robots',
-        'vla-robots/vision-language-integration',
-        'vla-robots/action-generation-and-execution'
+        'modules/module-4-vision-language-action/vision-language-action',
+        'modules/module-4-vision-language-action/humanoid-kinematics-locomotion',
+        'modules/module-4-vision-language-action/capstone-project',
       ],
     },
-    {
-      type: 'category',
-      label: 'Module 6: Build Your Own Humanoid',
-      items: [
-        'build-your-own-humanoid/humanoid-robot-design-principles',
-        'build-your-own-humanoid/humanoid-control-systems',
-        'build-your-own-humanoid/conceptual-humanoid-assembly'
-      ],
-    },
+
+    'course-summary',
   ],
 };
 
-export default sidebars;
+module.exports = sidebars;

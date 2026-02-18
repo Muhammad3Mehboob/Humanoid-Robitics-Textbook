@@ -2,28 +2,53 @@
 sidebar_position: 1
 ---
 
-# Introduction to Physical AI & Humanoid Robotics
+# Physical AI & Humanoid Robotics Textbook
 
-Welcome to the AI-Native Physical AI & Humanoid Robotics Textbook! This comprehensive guide is designed to introduce beginners to the fascinating world of robotics, from fundamental concepts to advanced topics like NVIDIA Isaac and Vision-Language-Action (VLA) robots.
+Welcome to the comprehensive AI-Native textbook on Physical AI & Humanoid Robotics! This 13-week course is organized into 4 core modules, designed to take you from fundamental concepts to advanced humanoid robotics applications.
+
+## Course Structure
+
+This textbook follows a structured 13-week curriculum organized into 4 essential modules:
+
+### Module 1: ROS 2 (Robot Nervous System)
+- **Week 1-2**: Foundations - Introduction to Physical AI and Physical Laws
+- **Week 3-5**: ROS 2 - Basics, Actions, and Sensors
+
+### Module 2: Gazebo + Unity (Digital Twin)
+- **Week 6-7**: Simulation - Gazebo and Unity Robotics Pipeline
+
+### Module 3: NVIDIA Isaac (AI-Robot Brain)
+- **Week 8-10**: AI Control - Isaac basics, Perception, and Sim-to-Real
+
+### Module 4: Vision-Language-Action + Capstone
+- **Week 11-12**: Humanoid Robotics - Kinematics and Locomotion
+- **Week 13**: Vision-Language-Action - Advanced integration
+- **Capstone**: Full humanoid project implementation
 
 ## What You'll Learn
 
-This textbook covers 6 essential modules:
+By the end of this course, you will understand:
+- How to design and implement robot nervous systems using ROS 2
+- Digital twin simulation techniques with Gazebo and Unity
+- AI-driven robot control using NVIDIA Isaac
+- Humanoid robot kinematics, locomotion, and control
+- Vision-Language-Action integration for advanced robotics
+- Complete humanoid robot implementation from simulation to real-world application
 
-1. **Physical AI Foundations** - Understanding embodied intelligence, sensors, and robot movement
-2. **ROS2: Robot Nervous System** - Learning how robots communicate through nodes, topics, and services
-3. **Digital Twin Simulation** - Exploring Gazebo and Unity for robot simulation
-4. **NVIDIA Isaac Robotics** - Mastering Isaac Sim and Isaac ROS for advanced robotics
-5. **VLA Robots** - Understanding Vision-Language-Action concepts for intuitive human-robot interaction
-6. **Build Your Own Humanoid** - Conceptually assembling your own humanoid robot
+## Course Features
 
-Each module contains 3 chapters designed to be readable in 10-15 minutes, with clear English explanations, Roman Urdu key terms, AI-generated diagrams, real-world examples, and exercises.
+- **Interactive Content**: Personalized learning based on your background
+- **Bilingual Support**: Content available in English and Urdu
+- **AI-Generated Materials**: Chapters, diagrams, and assessments created with Claude Code
+- **Hands-on Labs**: Practical exercises for each concept
+- **Code Examples**: Real-world implementations in ROS 2, Isaac, and simulation environments
 
 ## Target Audience
 
-This textbook is perfect for:
-- Complete beginners with no robotics experience
-- Students seeking to understand modern robotics concepts
-- Anyone interested in AI, simulation, and humanoid robots
+This textbook is designed for:
+- Students and professionals interested in robotics and AI
+- Engineers looking to understand humanoid robotics
+- Researchers working on embodied AI systems
+- Anyone curious about the intersection of AI and robotics
 
-No heavy coding or complex installations required - just conceptual understanding!
+The content is structured to maintain Flesch-Kincaid Grade 11-14 readability level for optimal learning.

@@ -1,30 +1,168 @@
 /**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
+ * Custom CSS for Physical AI & Humanoid Robotics Textbook
+ * Academic theme with robotics-focused styling
  */
 
 /* You can override the default Infima variables here. */
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6d;
+  --ifm-color-primary: #1a73e8; /* Google blue for a technical/academic feel */
+  --ifm-color-primary-dark: #1866d1;
+  --ifm-color-primary-darker: #175db9;
+  --ifm-color-primary-darkest: #134c98;
+  --ifm-color-primary-light: #3b8cff;
+  --ifm-color-primary-lighter: #5e9fff;
+  --ifm-color-primary-lightest: #80b3ff;
   --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --docusaurus-highlighted-code-line-bg: rgba(26, 115, 232, 0.1);
+
+  /* Academic theme colors */
+  --academic-blue: #1a73e8;
+  --academic-blue-light: #e8f0fe;
+  --academic-gray: #5f6368;
+  --academic-light-gray: #f1f3f4;
+  --academic-dark-gray: #202124;
+
+  /* Robotics-themed accent colors */
+  --robotic-accent: #0d9d76;
+  --robotic-accent-light: #e6f4ea;
+  --robotic-warning: #f9ab00;
+  --robotic-error: #d93025;
 }
 
 /* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --ifm-color-primary: #8ab4f8;
+  --ifm-color-primary-dark: #669df6;
+  --ifm-color-primary-darker: #5b8adb;
+  --ifm-color-primary-darkest: #4a71b0;
+  --ifm-color-primary-light: #a4c8fc;
+  --ifm-color-primary-lighter: #bbd4fd;
+  --ifm-color-primary-lightest: #d3e0ff;
+  --docusaurus-highlighted-code-line-bg: rgba(26, 115, 232, 0.3);
+
+  /* Dark mode academic theme colors */
+  --academic-blue: #8ab4f8;
+  --academic-blue-light: #1a2a36;
+  --academic-gray: #9aa0a6;
+  --academic-light-gray: #2d3238;
+  --academic-dark-gray: #e8eaed;
+}
+
+/* Academic styling for content */
+.hero--primary {
+  background-color: var(--academic-blue-light);
+  color: var(--academic-dark-gray);
+}
+
+/* Custom styling for learning objectives */
+.learning-objectives {
+  background-color: var(--academic-blue-light);
+  border-left: 4px solid var(--academic-blue);
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+.learning-objectives h3 {
+  margin-top: 0;
+  color: var(--academic-dark-gray);
+}
+
+/* Custom styling for lab exercises */
+.lab-exercise {
+  border: 1px solid var(--academic-gray);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  background-color: var(--academic-light-gray);
+}
+
+.lab-exercise h3 {
+  color: var(--robotic-accent);
+  margin-top: 0;
+}
+
+/* Custom styling for code examples */
+.code-example {
+  background-color: #f8f9fa;
+  border-left: 4px solid var(--robotic-accent);
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+[data-theme='dark'] .code-example {
+  background-color: #2d3238;
+}
+
+/* Custom styling for assignments */
+.assignment {
+  border: 2px dashed var(--robotic-warning);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.assignment h3 {
+  color: var(--robotic-warning);
+  margin-top: 0;
+}
+
+/* Styling for quiz questions */
+.quiz-question {
+  background-color: var(--robotic-accent-light);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.quiz-question h4 {
+  margin-top: 0;
+  color: var(--robotic-accent);
+}
+
+/* Enhanced code block styling */
+.docusaurus-highlight-code-line {
+  background-color: rgba(0, 0, 0, 0.1);
+  display: block;
+  margin: 0 calc(-1 * var(--ifm-pre-padding));
+  padding: 0 var(--ifm-pre-padding);
+}
+
+[data-theme='dark'] .docusaurus-highlight-code-line {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+/* Navigation sidebar enhancements */
+.menu__list-item-collapsible .menu__link--sublist {
+  font-weight: 600;
+}
+
+/* Bilingual toggle styling */
+.bilingual-toggle {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1rem;
+}
+
+/* Personalization button styling */
+.personalize-button {
+  background-color: var(--robotic-accent);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 0.5rem 0;
+}
+
+.personalize-button:hover {
+  background-color: #0b8a69;
+}
+
+/* Urdu text styling */
+.urdu-text {
+  font-family: 'Noto Sans Arabic', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  direction: rtl;
+  text-align: right;
+  font-size: 1.1em;
+  line-height: 1.8;
 }
